@@ -1,0 +1,107 @@
+.student-list-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  background-color: #f9f9fb;
+  border-radius: 16px;
+}
+
+.student-list-container h2 {
+  color: #2a7ae4;
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.no-data {
+  color: #999;
+  font-size: 1rem;
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* Grid Layout */
+.student-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+/* Student Card */
+.student-card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  text-align: left;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.student-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.student-details h3 {
+  margin-bottom: 10px;
+  color: #333;
+  font-size: 1.2rem;
+}
+
+.student-details p {
+  margin: 5px 0;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* Buttons */
+.card-buttons {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 15px;
+}
+
+.card-buttons button {
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-left: 8px;
+}
+
+.edit-btn {
+  background-color: #2a7ae4;
+  color: white;
+}
+
+.edit-btn:hover {
+  background-color: #1b5ec6;
+}
+
+.delete-btn {
+  background-color: #f44336;
+  color: white;
+}
+
+.delete-btn:hover {
+  background-color: #d32f2f;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .student-card {
+    padding: 16px;
+  }
+
+  .card-buttons {
+    flex-direction: column;
+    align-items: flex-end;
+  }
+
+  .card-buttons button {
+    width: 100%;
+    margin: 6px 0 0 0;
+  }
+}
